@@ -5,7 +5,7 @@ Welcome to the gbgtechWeb wiki!
 * Edit post
 * Export events to callender
 * Email post to correct users.
-* 3-party login(Google).
+* (IMax)3-party login(Google).
 * (Peter)Static info.
 
 ###Really nice to have:
