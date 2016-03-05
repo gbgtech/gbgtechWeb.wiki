@@ -6,8 +6,8 @@ Welcome to the gbgtechWeb wiki!
 * [ ] Export events to callender
 * [ ] Email post to correct users.
 * [ ] Admin interface for handling posts
-* [ ] (IMax)3-party login(Google).
-* [ ] (Peter)Static info.
+* [ ] 3-party login(IMax)(Google).
+* [ ] Static info.(Peter)
 
 ###Really nice to have:
 * [ ] Admin can set admin to user.
